@@ -1,5 +1,5 @@
 /* שפת הפרומפט: offline cache. Bump VERSION on every release. */
-const VERSION = "pl-2026-12-01a";
+const VERSION = "pl-2026-12-02a";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
